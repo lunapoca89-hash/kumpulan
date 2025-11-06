@@ -1,0 +1,102 @@
+.verification-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    /* Menghapus latar belakang agar GIF terlihat menempel */
+    background: none; 
+    border-radius: 20px;
+    /* Menghapus shadow kontainer utama agar tidak mengganggu ilusi */
+    box-shadow: none; 
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.verification-container h2 {
+    color: #fff;
+    margin-bottom: 20px; /* Dibuat lebih dekat ke GIF */
+    font-size: 1.5rem;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.gif-embed {
+    margin-bottom: 10px; /* Dibuat lebih dekat ke tombol */
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3); /* Sedikit shadow untuk GIF */
+    position: relative;
+    z-index: 1;
+}
+
+/* Styling untuk tombol Lanjut: BIRU KEPERCAYAAN */
+.continue-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17px 30px;
+    
+    /* Warna Dasar Biru (Trust/Aman) */
+    background: #007bff; /* Biru cerah, sangat kontras dengan BG gelap */
+    border: 2px solid #0056b3; /* Border Biru Tua */
+    
+    border-radius: 16px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    
+    /* PERUBAHAN FONT UNTUK KEJELASAN */
+    font-weight: 800; /* Ditingkatkan dari 600/700 ke 800 (Extra Bold) */
+    letter-spacing: 0.5px; /* Menambahkan spasi antar huruf sedikit */
+    
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 350px;
+    margin-top: 0;
+    z-index: 2; /* Pastikan di atas efek lain */
+}
+
+/* Mengubah efek before untuk warna biru yang solid (Blue Hover effect) */
+.continue-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #0056b3; /* Warna Biru Tua untuk efek hover */
+    transition: width 0.4s ease;
+    z-index: -1;
+    border-radius: 14px;
+}
+
+.continue-btn:hover::before {
+    width: 100%;
+}
+
+.continue-btn:hover {
+    transform: translateY(-3px);
+    /* Shadow Biru untuk kesan 'aman' dan 'terpercaya' */
+    box-shadow: 0 8px 30px rgba(0, 123, 255, 0.5); 
+    border-color: #007bff;
+}
+
+/* Responsive untuk halaman verifikasi */
+@media (max-width: 768px) {
+    .verification-container {
+        min-height: 100vh;
+        max-width: 100%;
+        padding: 20px 15px;
+        justify-content: center;
+    }
+    
+    .continue-btn, .gif-embed {
+        max-width: 100%;
+        width: 100%;
+    }
+}

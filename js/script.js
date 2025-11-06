@@ -1,3 +1,34 @@
+// SCRIPT BARU UNTUK POP UP PERINGATAN
+/*
+document.addEventListener('DOMContentLoaded', function() {
+    const warningModal = document.getElementById('ageWarningModal');
+    const proceedButton = document.getElementById('btnProceed');
+    // const goBackButton = document.getElementById('btnGoBack'); // Dihapus
+
+    // Mencegah scroll pada body ketika modal aktif
+    document.body.style.overflow = 'hidden';
+    document.body.style.position = 'fixed';
+    document.body.style.width = '100%';
+    document.body.style.height = '100%';
+
+    // Menampilkan modal ketika halaman dimuat
+    warningModal.style.display = 'flex';
+
+    // Tombol Lanjut (Sembunyikan modal)
+    proceedButton.addEventListener('click', function() {
+        warningModal.style.display = 'none';
+        // Kembalikan scroll normal
+        document.body.style.overflow = '';
+        document.body.style.position = '';
+        document.body.style.width = '';
+        document.body.style.height = '';
+    });
+
+    // Kode untuk goBackButton (Aku Masih Bocil Bang) dihapus.
+});
+*/
+// AKHIR SCRIPT POP UP PERINGATAN
+
 /**
  * 💖 Heart Click Effect
  * Creates a floating heart emoji wherever a link button is clicked.
@@ -17,7 +48,9 @@ document.querySelectorAll('.link-btn').forEach(btn => {
 /**
  * ✅ Photocard Slider Logic
  * Handles the infinite scroll and simultaneous image flipping effect.
+ * // DIHAPUS
  */
+/*
 (function initSimultaneousSwitcher() {
     const track = document.querySelector('.photocard-track');
     if (!track) return;
@@ -45,3 +78,4 @@ document.querySelectorAll('.link-btn').forEach(btn => {
         setInterval(flipImages, 5000);
     }, 2000);
 })();
+*/
